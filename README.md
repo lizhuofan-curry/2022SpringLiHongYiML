@@ -108,6 +108,17 @@ git clone https://github.com/lizhuofan-curry/LiHongYiML-2021-2022.git
 
 如果仓库已经克隆但大文件尚未下载，可在仓库目录执行 `git lfs pull`。
 
+## 我的相关 AI 学习与应用项目
+
+这份课程资料是我机器学习学习路线的一部分。如果你想继续看更偏工程和应用的项目，可以参考：
+
+| 项目 | 方向 | 简介 |
+|---|---|---|
+| [问渠 Wenqu](https://github.com/lizhuofan-curry/wenqu) | AI 个性化陪读室 | 以原文证据为核心，支持材料地图、双轨讲解、主动回忆、复述诊断与学习档案。 |
+| [LLM Full-Stack Journey](https://github.com/lizhuofan-curry/LLM-FullStack-Journey) | LLM 全栈学习 | FastAPI AI Study Coach、离线 Provider、测试与 CI，持续扩展 RAG / LangGraph。 |
+| [智图寻宝 Shop Vision](https://github.com/lizhuofan-curry/smart-image-treasure-hunt) | CV / 商品视觉 | 商品分类、图像去噪、相似检索与 Kimi 多模态商品文案生成。 |
+| [PyTorch 深度学习实践](https://github.com/lizhuofan-curry/LiuErDaRenPyTorch) | PyTorch 学习资料 | 课程笔记、实验脚本、CNN / RNN / LSTM 实测记录。 |
+
 ## 版权说明
 
 课程讲义、投影片及其中的内容版权归李宏毅老师、授课讲者与课程团队等原权利人所有，仅供学习与研究参考。仓库中的 MIT License 仅适用于仓库作者自行创作且有权授权的内容，不自动适用于这些第三方课程资料。
